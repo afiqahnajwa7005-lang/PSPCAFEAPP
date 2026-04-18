@@ -1,0 +1,32 @@
+body {
+    background-color: #a2b8cd;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #2b8157;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+#output p {
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+#output strong {
+    display: inline-block;
+    width: 150px;
+}
+
+.btn {
+    min-width: 140px;
+}
+
+/* Responsif untuk skrin kecil */
+@media (max-width: 576px) {
+    h1 { font-size: 24px; }
+    #output strong { width: 120px; }
+}
